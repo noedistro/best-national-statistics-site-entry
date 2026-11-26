@@ -1,0 +1,1 @@
+{"description":"Velmarra National Statistics Office — a static national statistics site (fictional country). Built for the make.fun best-national-statistics-site bounty.","name":"velmarra-statistics-site","private":true,"scripts":{"serve":"node serve.ts","test":"node --test tests/"},"type":"module","version":"1.0.0"}
